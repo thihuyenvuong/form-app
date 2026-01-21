@@ -2,11 +2,12 @@
 import { Component } from '@angular/core';
 import { ReactiveFormsModule, FormGroup, FormControl, Validators, AbstractControl } from '@angular/forms';
 import { CommonModule } from '@angular/common';
+import { SummaryComponent } from './summary/summary';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [ReactiveFormsModule, CommonModule],
+  imports: [ReactiveFormsModule, CommonModule, SummaryComponent],
   templateUrl: './app.html',
   styleUrls: ['./app.scss']
 })

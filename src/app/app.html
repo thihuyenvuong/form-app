@@ -36,8 +36,6 @@
   </form>
 
   <div *ngIf="submitted">
-    <h2>Form Values:</h2>
-    <pre>{{ formData | json }}</pre>
-    <p *ngIf="submitted">Formatted: {{ formData.birthDate | date:'longDate' }}</p>
+    <app-summary [data]="formData"></app-summary>
   </div>
 </div>
